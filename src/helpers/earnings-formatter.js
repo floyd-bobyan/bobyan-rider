@@ -1,7 +1,7 @@
 import { EARNINGS_BREAKDOWN } from "../utils/earnings-breakdown";
 
 export const CURRENCY_LABEL = "";   // e.g. "KWD", "AED", "SAR"
-export const MONEY_DECIMALS = 2;    // KWD uses 3
+export const MONEY_DECIMALS = 3;    // KWD uses 3
 
 const moneyFormat = new Intl.NumberFormat("en-US", {
   minimumFractionDigits: MONEY_DECIMALS,
