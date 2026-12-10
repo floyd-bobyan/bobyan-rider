@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from 'react-redux';
 
 import styles from "./styles.module.scss"
-import loginpic from "../../../assets/login.png"
+import deliveryrider from "../../../assets/delivery-rider.svg"
 import { loginUser } from "../../../lib/slices/login";
 import { redirect } from "next/navigation";
 import uris from "../../../utils/uris";
@@ -46,15 +46,15 @@ const LoginMain = () => {
             <div className={styles["login-page-container"]}>
                 <div className={styles["image-container"]}>
                     <Image
-                        src={loginpic}
+                        src={deliveryrider}
                         alt="Bobyan Riders Login"
                         className={styles["login-image"]}
                     />
                 </div>
 
                 <div className={styles["login-form-container"]}>
-                    <div className={styles["header"]}>BOBYAN DELIVERY</div>
-                    <div className={styles["sub-text"]}>Welcome, please login to your account</div>
+                    <div className={styles["header"]}>RIDER CONNECT</div>
+                    <div className={styles["sub-text"]}>Welcome partner, please login to your account</div>
                     <div className={styles["form-container"]}>
                         <div className={styles["input-wrapper"]}>
                             <label>Talabat ID</label>

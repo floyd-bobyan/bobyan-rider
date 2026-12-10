@@ -6,7 +6,7 @@ export const EARNINGS_BREAKDOWN = [
     fields: [
       { key: "Total Pick-Up Orders (Talabat)", type: "count" },
       { key: "Total Drop-Off Orders (Talabat)", type: "count" },
-      { key: "Multiple Orders (Talabat)", type: "count" },
+      { key: "Double Orders (Talabat)", type: "count" },
       { key: "Total Orders (Jahez)", type: "count" },
       { key: "Total Orders (Keeta)", type: "count" },
       { key: "Bonus Orders", type: "count" },
@@ -22,8 +22,8 @@ export const EARNINGS_BREAKDOWN = [
       { key: "Salary (Talabat)", type: "money" },
       { key: "Salary (Jahez)", type: "money" },
       { key: "Salary (Keeta)", type: "money" },
-      { key: "Salary Rate Bonus", type: "money" },
-      { key: "Multiple Orders Bonus", type: "money" },
+      { key: "Bonus Order Amount", type: "money" },
+      { key: "Double Orders Amount", type: "money" },
       { key: "Two Years Bonus", type: "money" },
       { key: "Salary (Keemart-Scouts)", type: "money" },
       { key: "Incentive", type: "money" },
@@ -53,7 +53,7 @@ export const EARNINGS_BREAKDOWN = [
       { key: "Negative Salary Deduction", type: "money" },
       { key: "Bike Service Charges Deduction", type: "money" },
       { key: "Jahez Deduction", type: "money" },
-      { key: "Talabat Deduction", type: "money" },
+      { key: "Sales Cash", type: "money" },
       { key: "Total Deductions", type: "money", bold: true },
     ],
   }

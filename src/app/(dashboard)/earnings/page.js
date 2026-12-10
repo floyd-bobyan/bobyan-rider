@@ -77,7 +77,7 @@ const EarningsMain = () => {
             <div className={styles["orders-section"]}>
               {(salaryDetails?.length <= 0) ? (
                 <div className={styles["error-card"]}>
-                Please Contact Supervisor or visit nearest Office!
+                Kindly Contact Your Supervisor!!!
                 </div>
               ) : (
                 <>
