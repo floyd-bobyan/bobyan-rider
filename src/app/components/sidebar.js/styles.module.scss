@@ -24,6 +24,17 @@
     }
   }
 
+  .logo-text {
+    width: 100%;
+    font-size: 22px;
+    text-align: center;
+    line-height: 40px;
+    font-weight: 600;
+    padding: 10px 0px;
+    box-sizing: border-box;
+    color: $text-primary;
+  }
+
   .menu-container {
     width: 100%;
     height: 100%;

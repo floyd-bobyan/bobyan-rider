@@ -3,8 +3,8 @@ import StoreProvider from "./storeprovider";
 import "./globals.css";
 
 export const metadata = {
-  title: "Bobyan Riders",
-  description: "Platform for the riders to preview performance, earning details and many more",
+  title: "Rider Connect",
+  description: "Platform for the riders to preview performance, earning details and many more. Built by Floyd Manuel Dsouza",
 };
 
 export default function RootLayout({ children }) {

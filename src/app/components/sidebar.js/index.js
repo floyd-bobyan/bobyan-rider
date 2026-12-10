@@ -54,11 +54,12 @@ const Sidebar = () => {
 
   return (
     <div className={styles["sidebar-main"]}>
-      <Image
+      {/* <Image
         className={styles["logo"]}
         alt="Bobyan Delivery"
         src={bobyanLogo}
-      />
+      /> */}
+      <div className={styles["logo-text"]}>RIDER CONNECT</div>
       <div className={styles["menu-container"]}>
         <>
           {sidebarData?.map((menu) => {

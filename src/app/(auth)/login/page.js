@@ -85,7 +85,7 @@ const LoginMain = () => {
                             {loading ? "Logging in..." : "Login"}
                         </div>
                         <div className={styles["error-message"]}>
-                            {loginError && <span className={styles["error-message"]}>{errors}</span>}
+                            {loginError && <span className={styles["error-message"]}>Kindly Contact Supervisor</span>}
                         </div>
                     </div>
                 </div>
