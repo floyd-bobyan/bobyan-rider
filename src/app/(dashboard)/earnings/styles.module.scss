@@ -68,6 +68,14 @@
     padding: 30px 0px;
     box-sizing: border-box;
 
+    .error-card {
+      width: 100%;
+      text-align: center;
+      line-height: 25px;
+      color: $primary-color;
+      font-weight: 600;
+    }
+
     .stats-card {
       display: flex;
       align-items: center;

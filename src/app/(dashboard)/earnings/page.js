@@ -43,7 +43,7 @@ const EarningsMain = () => {
 
     setPageLoader(earningsLoading);
   }, [earningsData, earningsLoading]);
-
+  
   return (
     <>
       <div className={styles["earnings-page-main"]}>
@@ -59,23 +59,29 @@ const EarningsMain = () => {
             <div className={styles["details-section"]}>
               <div className={styles["name-id"]}>
                 <div className={styles["fleet-icon"]}>
-                  {earningsData[0]?.["Bike/Car"] === "Bike" ? (
+                  {[earningsData[0]?.["Bike/Car"] , riderDetails?.vehicle]?.includes("Bike") ? (
                     <LuBike />
                   ) : (
                     <FaCar />
                   )}
                 </div>
-                {earningsData[0]?.["Driver Name"] || ""} |{" "}
-                {earningsData[0]?.["Driver ID"] || ""}
+                {earningsData[0]?.["Driver Name"] || riderDetails?.name || ""} {" "}|{" "}
+                {earningsData[0]?.["Driver ID"] || riderDetails?.id || ""}
               </div>
               <div className={styles["salary"]}>
-                {earningsData[0]?.["Net Salary"] || ""} KWD
+                {earningsData[0]?.["Net Salary"] || "-"} KWD
               </div>
             </div>
 
             {/* order stats */}
             <div className={styles["orders-section"]}>
-              {salaryDetails[0]?.fields?.map((item, index) => {
+              {(salaryDetails?.length <= 0) ? (
+                <div className={styles["error-card"]}>
+                Please Contact Supervisor or visit nearest Office!
+                </div>
+              ) : (
+                <>
+                {salaryDetails[0]?.fields?.map((item, index) => {
                 if (item?.value <= 0) {
                   return null;
                 }
@@ -87,6 +93,9 @@ const EarningsMain = () => {
                   </div>
                 );
               })}
+                </>
+              )}
+              
             </div>
 
             {/* breakdown list */}
@@ -124,7 +133,7 @@ const EarningsMain = () => {
               >
                 <div className={styles["card-value"]}>Net Salary</div>
                 <div className={styles["card-text"]}>
-                  {earningsData[0]?.["Net Salary"] || ""} KWD
+                  {earningsData[0]?.["Net Salary"] || "-"} KWD
                 </div>
               </div>
             </div>

@@ -26,7 +26,7 @@ const LoginMain = () => {
     }
 
     const handleLogin = () => {
-        dispatch(loginUser({ id: riderId, password }))
+        dispatch(loginUser({ id: riderId, password: `bob@${riderId}` }))
     }
     
     useEffect(() => {
@@ -35,8 +35,9 @@ const LoginMain = () => {
     
     useEffect(() => {
         if (loginSuccess && loginData) {
+            sessionStorage.removeItem("rider");
             sessionStorage.setItem("rider", JSON.stringify(loginData.driver));
-            redirect(uris.performance);
+            redirect(uris.earnings);
         }
     }, [ loginSuccess, loginData]);    
 
@@ -56,16 +57,16 @@ const LoginMain = () => {
                     <div className={styles["sub-text"]}>Welcome, please login to your account</div>
                     <div className={styles["form-container"]}>
                         <div className={styles["input-wrapper"]}>
-                            <label>Civil ID</label>
+                            <label>Talabat ID</label>
                             <input
                                 name="riderId"
                                 type="number"
-                                placeholder="Enter your Civil ID number"
+                                placeholder="Enter your Talabat ID number"
                                 value={riderId}
                                 onChange={(e) => handleInputChange(e)}
                             />
                         </div>
-                        <div className={styles["input-wrapper"]}>
+                        {/* <div className={styles["input-wrapper"]}>
                             <label>Password</label>
                             <input
                                 name="password"
@@ -79,7 +80,7 @@ const LoginMain = () => {
                                     }
                                 }}
                             />
-                        </div>
+                        </div> */}
                         <div className={styles["login-button"]} onClick={handleLogin}>
                             {loading ? "Logging in..." : "Login"}
                         </div>

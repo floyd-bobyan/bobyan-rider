@@ -118,6 +118,9 @@
           text-align: center;
           color: red;
           font-size: 14px;
+          font-weight: 600;
+          padding-bottom: 20px;
+          box-sizing: border-box;
         }
       }
     }
@@ -131,9 +134,15 @@
       justify-content: flex-start;
 
       .image-container {
+        width: 100%;
         height: fit-content;
-        max-height: 30vh;
+        max-height: 40vh;
         border-right: none;
+
+        img { 
+          max-width: 70vw;
+          margin: auto;
+        }
       }
 
       .login-form-container {

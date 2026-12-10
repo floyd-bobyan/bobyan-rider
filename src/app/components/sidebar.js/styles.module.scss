@@ -1,94 +1,126 @@
 @import "../../variables.scss";
 
 .sidebar-main {
-    width: 250px;
-    height: 100vh;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 20px;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: $bg-white;
+
+  .logo {
+    display: block;
+    width: 100px;
+    height: auto;
+    margin: 10px auto 20px;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .menu-container {
+    width: 100%;
+    height: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-start;
     flex-direction: column;
-    gap: 20px;
-    padding: 5px;
-    box-sizing: border-box;
-    background-color: $bg-white;
+    gap: 10px;
+    position: relative;
 
-    .logo {
-        display: block;
-        width: 100px;
-        height: auto;
-        margin: 10px auto 20px;
+    .menu-wrapper {
+      width: 100%;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 15px;
+      box-sizing: border-box;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
 
-        img {
-            width: 100%;
-            height: auto;
-        }
+      &.active-menu {
+        background-color: $bg-primary;
+        color: $bg-white;
+      }
+
+      &.inactive-menu {
+        background-color: $bg-white;
+        color: $text-primary;
+      }
     }
 
-    .menu-container {
-        width: 100%;
+    .menu-footer {
+      position: absolute;
+      bottom: 0;
+      padding-bottom: 20px;
+      box-sizing: border-box;
+
+      &-item {
         display: flex;
         align-items: center;
-        justify-content: flex-start;
-        flex-direction: column;
+        justify-content: center;
         gap: 10px;
-
-        .menu-wrapper {
-            width: 100%;
-            padding: 15px;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;    
-            gap: 15px;
-            box-sizing: border-box;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-            
-            &.active-menu {
-                background-color: $bg-primary;
-                color: $bg-white;;
-            }
-            
-            &.inactive-menu {
-                background-color: $bg-white;
-                color: $text-primary;
-            }
-        }
+        cursor: pointer;
+        color: $text-primary;
+      }
     }
+  }
 }
 
 @media (max-width: 800px) {
-    .sidebar-main {
-        width: 100%;
-        height: 65px;
-        justify-content: center;
-        align-items: center;
+  .sidebar-main {
+    width: 100%;
+    height: 65px;
+    justify-content: center;
+    align-items: center;
 
-        .logo {
-            display: none;
-        }
-
-        .menu-container {
-            justify-content: center;
-            flex-direction: row;
-            gap: 20px;
-
-            .menu-wrapper {
-                flex-direction: column;
-                gap: 3px;
-                padding: 5px 15px;
-                box-sizing: border-box;
-                font-size: 14px;
-                width: fit-content;
-
-                .menu-icon {
-                    font-size: 20px;
-                }
-
-                .menu-name {
-                    font-size: 10px;
-                }
-            }
-        }
+    .logo {
+      display: none;
     }
+
+    .menu-container {
+      justify-content: center;
+      flex-direction: row;
+      gap: 20px;
+
+      .menu-wrapper {
+        flex-direction: column;
+        gap: 3px;
+        padding: 5px 15px;
+        box-sizing: border-box;
+        font-size: 14px;
+        width: fit-content;
+
+        .menu-icon {
+          font-size: 20px;
+        }
+
+        .menu-name {
+          font-size: 10px;
+        }
+      }
+
+      .menu-footer {
+        padding-bottom: 0;
+        position: initial;
+
+        &-item {
+          flex-direction: column-reverse;
+          gap: 3px;
+          padding: 5px 15px;
+          box-sizing: border-box;
+          font-size: 14px;
+          width: fit-content;
+        }
+      }
+    }
+  }
 }
