@@ -1,4 +1,4 @@
-import { getRiderEarnings } from "../../../lib/script-connect/earnings";
+import { getRiderEarnings } from "../../../lib/earnings-connect/earnings";
 
 export async function GET(req) {
   try {

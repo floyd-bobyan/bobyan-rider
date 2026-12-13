@@ -1,9 +1,5 @@
 import "server-only";
 
-console.log("URL", process.env.NEXT_PUBLIC_APPS_SCRIPT_URL);
-console.log("URL", process.env.NEXT_PUBLIC_APPS_SCRIPT_TOKEN);
-
-
 export async function callScript<T>(
   action: string,
   payload: Record<string, unknown> = {}

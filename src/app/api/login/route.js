@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { loginRider } from "../../../lib/script-connect/login";
+import { loginRider } from "../../../lib/earnings-connect/login";
 
 export async function POST(req) {
   try {

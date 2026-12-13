@@ -1,0 +1,111 @@
+@import "../../variables.scss";
+
+.performance-page-main {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 20px;
+  color: $text-primary;
+
+  .page-header {
+    font-size: 18px;
+    font-weight: bold;
+    color: $text-primary;
+  }
+
+  .details-loader {
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+      .stats-section {
+        width: 100%;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        color: $primary-color;
+     
+        .total-section {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 10px;
+
+            .label{ 
+                font-size: 12px;
+            }
+
+            .text{ 
+                width: 80px;
+                height: 80px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 5px solid $border-light;
+                border-radius: 80px;
+                text-align: center;
+                font-weight: 600;
+                font-size: 30px;
+            }
+        }
+    }
+
+  .details-section {
+    width: 100%;
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    .title {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 15px;
+        font-weight: 600;
+        color: $text-primary;
+    }
+
+    .calender-wrapper {
+        width: fit-content;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        .calender-card {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 10px;
+            border: 1px solid $border-light;
+            padding: 5px;
+            box-sizing: border-box;
+            color: $text-primary;
+            text-align: start;
+            font-size: 10px;
+            
+            .calender-order {
+                width: 100%;
+                text-align: end;
+                font-size: 24px;
+                font-weight: 600;
+            }
+        }
+    }
+  }
+
+}
