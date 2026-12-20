@@ -27,7 +27,7 @@ const sidebarData = [
 ];
 
 const Sidebar = () => {
-  const [activeMenu, setActiveMenu] = useState(2);
+  const [activeMenu, setActiveMenu] = useState(1);
   const router = useRouter();
   const dispatch = useDispatch()
 

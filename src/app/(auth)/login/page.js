@@ -37,7 +37,7 @@ const LoginMain = () => {
         if (loginSuccess && loginData) {
             sessionStorage.removeItem("rider");
             sessionStorage.setItem("rider", JSON.stringify(loginData.driver));
-            redirect(uris.earnings);
+            redirect(uris.performance);
         }
     }, [ loginSuccess, loginData]);    
 
