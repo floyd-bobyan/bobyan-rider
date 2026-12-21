@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Rider Connect',
-    short_name: 'RiCon',
+    short_name: 'RiConnect',
     description: 'Rider Connect to view my performance and earnings',
     start_url: '/login',
     display: 'standalone',
