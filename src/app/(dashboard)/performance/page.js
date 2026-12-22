@@ -43,7 +43,7 @@ const PerformanceMain = () => {
 
   useEffect(() => {
     const storedRiderDetails = JSON.parse(
-      sessionStorage.getItem("rider") || "",
+      localStorage.getItem("rider") || null,
     );
 
     if (storedRiderDetails?.id) {

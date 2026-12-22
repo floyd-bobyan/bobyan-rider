@@ -38,8 +38,8 @@ const Sidebar = () => {
 
   const onLogout = () => {
     dispatch(logout())
-    sessionStorage.removeItem("rider");
-    router.push("/login");
+    localStorage.removeItem("rider");
+    router.push(uris?.login);
   };
 
   useEffect(() => {
@@ -51,6 +51,16 @@ const Sidebar = () => {
       setActiveMenu(activeMenuItem.id);
     }
   }, []);
+
+  useEffect(() => {
+    const storedRiderDetails = JSON.parse(
+      localStorage.getItem("rider") || null,
+    );
+
+    if(!storedRiderDetails?.id) {
+      onLogout()
+    }
+  }, [])
 
   return (
     <div className={styles["sidebar-main"]}>

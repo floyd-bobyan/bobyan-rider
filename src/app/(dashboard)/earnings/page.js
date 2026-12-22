@@ -25,7 +25,7 @@ const EarningsMain = () => {
 
   useEffect(() => {
     const storedRiderDetails = JSON.parse(
-      sessionStorage.getItem("rider") || "",
+      localStorage.getItem("rider") || "",
     );
 
     if (storedRiderDetails?.id) {
