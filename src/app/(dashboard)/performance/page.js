@@ -166,34 +166,36 @@ const PerformanceMain = () => {
               </div>
 
               {/* Minimum */}
-              <div className={styles["performance-gauge-item"]}>
-                <div className={styles["performance-gauge-item-left"]}>
-                  <Progress
-                    type="circle"
-                    railColor="#D4D4D4"
-                    size="small"
-                    strokeColor="#614C88"
-                    percent={Math.round(
-                      (performanceData?.total / riderPerformance?.min) * 100,
-                    )}
-                  />
-                  <div className={styles["lable"]}>Minimum Orders</div>
-                </div>
-                <div className={styles["performance-gauge-item-right"]}>
-                  <div className={styles["pending-description"]}>
-                    <span className={styles["description-label"]}>
-                      Pending:
-                    </span>
-                    {riderPerformance?.minimum?.pending} Orders
+              {riderPerformance?.minimum?.perDay > 10 && (
+                <div className={styles["performance-gauge-item"]}>
+                  <div className={styles["performance-gauge-item-left"]}>
+                    <Progress
+                      type="circle"
+                      railColor="#D4D4D4"
+                      size="small"
+                      strokeColor="#614C88"
+                      percent={Math.round(
+                        (performanceData?.total / riderPerformance?.min) * 100,
+                      )}
+                    />
+                    <div className={styles["lable"]}>Minimum Orders</div>
                   </div>
-                  <div className={styles["pending-description"]}>
-                    <span className={styles["description-label"]}>
-                      Required:
-                    </span>
-                    {riderPerformance?.minimum?.perDay}/day
+                  <div className={styles["performance-gauge-item-right"]}>
+                    <div className={styles["pending-description"]}>
+                      <span className={styles["description-label"]}>
+                        Pending:
+                      </span>
+                      {riderPerformance?.minimum?.pending} Orders
+                    </div>
+                    <div className={styles["pending-description"]}>
+                      <span className={styles["description-label"]}>
+                        Required:
+                      </span>
+                      {riderPerformance?.minimum?.perDay}/day
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
             </div>
 
             <p
